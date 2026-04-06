@@ -1,0 +1,49 @@
+{
+  "NBA": {
+    "total": 3,
+    "correct": 2,
+    "entries": [
+      {
+        "market": "Rockets vs Warriors",
+        "niche": "NBA",
+        "followed": true,
+        "was_correct": true,
+        "timestamp": "2026-04-06T17:46:52.556853"
+      },
+      {
+        "market": "Lakers vs Mavericks",
+        "niche": "NBA",
+        "followed": true,
+        "was_correct": true,
+        "timestamp": "2026-04-06T17:46:52.572833"
+      },
+      {
+        "market": "Hornets vs Timberwolves",
+        "niche": "NBA",
+        "followed": true,
+        "was_correct": false,
+        "timestamp": "2026-04-06T17:46:52.588316"
+      }
+    ]
+  },
+  "Geopolitics": {
+    "total": 2,
+    "correct": 1,
+    "entries": [
+      {
+        "market": "US forces enter Iran",
+        "niche": "Geopolitics",
+        "followed": true,
+        "was_correct": false,
+        "timestamp": "2026-04-06T17:46:52.603813"
+      },
+      {
+        "market": "Trump talk to Xi",
+        "niche": "Geopolitics",
+        "followed": true,
+        "was_correct": true,
+        "timestamp": "2026-04-06T17:46:52.616907"
+      }
+    ]
+  }
+}
